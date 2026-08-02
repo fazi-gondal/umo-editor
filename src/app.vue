@@ -77,9 +77,9 @@ const options = ref({
     // menus: ['base'],
   },
   document: {
-    title: tr('测试文档', 'Test Document'),
+    title: tr('', ''),
     content:
-      localStorage.getItem('document.content') || tr('<p>测试文档</p>', '<p>Test document</p>'),
+      localStorage.getItem('document.content') || tr('<p></p>', '<p></p>'),
     // structure: 'heading block*',
   },
   page: {
@@ -98,19 +98,12 @@ const options = ref({
     // ],
   },
   user: {
-    id: 'umoeditor',
-    label: 'Umo Editor',
+    id: 'Fazi',
+    label: 'Faizan Gondal',
     avatar: 'https://tdesign.gtimg.com/site/avatar.jpg',
   },
   users: [
-    { id: 'umodoc', label: 'Umo Team' },
-    { id: 'Cassielxd', label: 'Cassielxd' },
-    { id: 'Goldziher', label: "Na'aman Hirschfeld" },
-    { id: 'SerRashin', label: 'SerRashin' },
-    { id: 'ChenErik', label: 'ChenErik' },
-    { id: 'china-wangxu', label: 'china-wangxu' },
-    { id: 'Sherman Xu', label: 'xuzhenjun130' },
-    { id: 'testuser', label: tr('测试用户', 'Test User') },
+    { id: 'Fazi', label: 'Faizan Gondal' }
   ],
   // https://dev.umodoc.com/cn/docs/options/extensions#disableextensions
   disableExtensions: [],
@@ -122,7 +115,7 @@ const options = ref({
       setTimeout(() => {
         console.log('onSave', { content, page, document })
         resolve(tr('文档保存成功', 'Document saved successfully'))
-      }, 2000)
+      }, 20000)
     })
   },
   async onFileUpload(file) {

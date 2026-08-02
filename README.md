@@ -1,35 +1,99 @@
-## Umo Editor Introduction
+# Umo Editor Demo
 
-Umo Editor is an open-source document editor based on Vue3 and Tiptap3, providing an online editing experience similar to Microsoft Word. It provides powerful document editing capabilities and AI-assisted creation features. Umo Editor supports pagination and normal web layout, Markdown syntax, rich text editing, insertion of various node types, page style settings, document export, and printing. Additionally, it supports custom extensions, multi-language settings, and a dark theme. Umo Editor also supports web layout, and you can use it as a regular rich text editor.
+A Vue 3 demonstration application showcasing the integration and usage of **Umo Editor** ([`@umoteam/editor`](https://www.npmjs.com/package/@umoteam/editor)), a powerful open-source document editor based on Vue 3 and Tiptap 3 that provides a Microsoft Word-like editing experience.
 
-Additionally, Umo Editor supports custom extensions, multi-language settings, and dark theme. We also provide a standalone text preview component, [Umo Viewer](https://github.com/umodoc/viewer), which users can integrate into their projects to preview documents.
+[Official Website](https://www.umodoc.com/en) | [Documentation](https://dev.umodoc.com/en/docs/editor) | [Playground](https://www.umodoc.com/en/demo) | [GitHub Repository](https://github.com/umodoc/editor) | [NPM Package](https://www.npmjs.com/package/@umoteam/editor)
 
-Umo Editor's largest feature is that its code is completely open source and controllable. It supports private deployment, allowing you to use it in an intranet environment without worrying about data security issues. At the same time, Umo Editor is based on Vue3 and Tiptap3, both of which have rich ecosystems and communities, making it easy to solve problems when needed.
+---
 
-As an independent Vue3 plugin, Umo Editor can be easily integrated into various Vue3 projects with zero configuration. For non-Vue3 projects, you can embed Umo Editor into your project via an iframe.
+## 🚀 Key Features
 
-[Website](https://www.umodoc.com/en) | [Documentation](https://dev.umodoc.com/en/docs/editor) | [Playground](https://www.umodoc.com/en/demo) | [GitHub](https://github.com/umodoc/editor) | [NPM](https://www.npmjs.com/package/@umoteam/editor)
+- 📝 **Word-Like Document Editing**: Rich-text editing with support for pagination, web layout mode, Markdown syntax, page style settings, and bookmark navigation.
+- ⚡ **Built on Vue 3 & Tiptap 3**: Highly customizable and extensible architecture backed by rich ecosystems and active communities.
+- 📋 **Preset Document Templates**: Built-in structured templates (Work Tasks, Weekly Reports) with automatic English and Chinese localization.
+- 💾 **Async Save & Persistence**: Handles document saving with custom callbacks and auto-persists content to `localStorage`.
+- 📁 **File Attachment & Upload Support**: Integrated file upload handlers for PDF, SVG graphics, MP4 video, and audio assets.
+- 🌐 **Automatic Locale Detection**: Automatically detects browser language preferences with support for `en-US` and `zh-CN`.
+- 🔒 **Private & Secure Deployment**: 100% open-source code controllable for secure intranet and self-hosted environments.
 
-## Project Introduction
+---
 
-This project is a simple demo of Umo Editor, showing how to use Umo Editor in a Vue 3 project.
+## 🛠️ Tech Stack
 
-You can also preview and run it online with StackBlitz, CodeSandbox, or Github Pages:
+- **Framework**: [Vue 3](https://vuejs.org/) (Composition API with `<script setup>`)
+- **Core Editor**: [`@umoteam/editor`](https://www.npmjs.com/package/@umoteam/editor)
+- **Build Tool**: [Vite 7](https://vitejs.dev/)
 
-- View and run on [StackBlitz](https://stackblitz.com/~/github.com/umodoc/demo?file=src/app.vue)
-- View and run on [CodeSandbox](https://codesandbox.io/p/github/umodoc/demo/main?import=true)
-- View and run on [Github Pages](https://umodoc.github.io/demo/)
+---
 
-### Install Dependencies
+## 📁 Project Structure
+
+```
+umo-editor/
+├── public/          # Static assets & favicon
+├── src/
+│   ├── app.vue      # Main application component & Umo Editor configuration
+│   └── main.js      # Vue 3 entry point
+├── index.html       # Entry HTML document
+├── package.json     # Project dependencies and npm scripts
+├── vite.config.js   # Vite build configuration
+└── README.md        # Project documentation
+```
+
+---
+
+## 📦 Getting Started
+
+### Prerequisites
+
+- **Node.js**: `v18.0.0` or higher recommended
+- **Package Manager**: `npm` (included with Node.js)
+
+### Installation
+
+Clone the repository and install the project dependencies:
 
 ```bash
 npm install
 ```
 
-### Run the Project
+### Development
+
+Run the local development server:
 
 ```bash
 npm run dev
 ```
 
-For more information, please refer to the [Umo Editor Documentation](https://dev.umodoc.com/en/docs/editor)。
+Open your browser at `http://localhost:5173` (or the URL displayed in your terminal).
+
+### Production Build
+
+Build the project for production distribution:
+
+```bash
+npm run build
+```
+
+Preview the generated production build locally:
+
+```bash
+npm run preview
+```
+
+---
+
+## ⚙️ Demo Configuration Overview
+
+The primary demonstration setup is located in [`src/app.vue`](file:///d:/Expo/umo-editor/src/app.vue). Key configured capabilities include:
+
+- **Locale & i18n**: Automatic browser language detection with localized template content (`tr(cn, en)`).
+- **Custom Templates**: Structured starter layouts for work tasks and weekly status reports.
+- **Document Handlers**: Custom async `onSave` logic persisting document HTML to `localStorage`, and `onFileUpload` mock uploading for media types (PDF, SVG, MP4, Audio).
+- **User Context**: Active user profile (`Faizan Gondal`) and collaborative user listing configurations.
+
+---
+
+## 📄 License
+
+This project is licensed under the [MIT License](LICENSE).
